@@ -1,9 +1,5 @@
 # inhandz
 
-Turn photos into hand-drawn sketches, prints, and watercolor illustrations in your browser.
+Turn photos into pencil sketches, prints and watercolor illustrations.
 
-![inhandz preview](docs/preview.png)
-
-- Customize strokes, ink colors, paper textures, and print finishes.
-- Try presets and compare the result with the original in a split view.
-- Export images as PNG or JPG, individually or in batches.
+Open `index.html`, load one or more photos and choose a preset. Adjust the strokes and paper texture, then export individual images or a batch as PNG or JPG.

@@ -22,3 +22,9 @@ dist/
 *-inhandz.png
 *-inhandz.jpg
 inhandz-settings.json
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
