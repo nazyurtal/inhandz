@@ -17,3 +17,13 @@ Export individual images or the whole batch as PNG or JPG.
 ## Run locally
 
 Download the repository and open `index.html` in a browser. No build step is required.
+
+## Support
+
+For questions or bug reports, [open an issue](https://github.com/nazyurtal/inhandz/issues). Include your browser and steps to reproduce the problem.
+
+Maintained by [Naz Yurtal](https://github.com/nazyurtal).
+
+## License
+
+[MIT License](LICENSE)
