@@ -1,7 +1,19 @@
 # inhandz
 
-Turn photos into pencil sketches, prints and watercolor illustrations.
+Turn photos into sketches, prints and watercolor illustrations. Apply one look to a single image or a batch.
 
 [Open inhandz](https://nazyurtal.github.io/inhandz/)
 
-Open `index.html`, load one or more photos and choose a preset. Adjust the strokes and paper texture, then export individual images or a batch as PNG or JPG.
+## How to use
+
+1. Open one or more photos and choose a stroke style such as cross-hatch, stipple or woodcut.
+2. Adjust contour lines, shading and paper grain. Use **Variations** to explore other treatments.
+3. Compare the result with the original in split view.
+
+## Export
+
+Export individual images or the whole batch as PNG or JPG.
+
+## Run locally
+
+Download the repository and open `index.html` in a browser. No build step is required.
